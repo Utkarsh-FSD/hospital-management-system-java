@@ -18,6 +18,7 @@ A Spring Boot & Maven console application demonstrating OOP principles, construc
 - **Build Tool:** Maven
 - **Collections:** `ArrayList`, `LinkedHashMap`, `List`, `Map`
 - **IDE:** Eclipse IDE
+- ## How to Run
 
 ## Project Structure
 ```text
@@ -33,3 +34,11 @@ springboot05/
         │           └── HospitalFinder.java   # @SpringBootApplication entry point (CommandLineRunner)
         └── resources/
             └── application.properties
+```
+
+## How to Run
+
+### 1. Clone the repository
+```bash
+git clone [https://github.com/Utkarsh-FSD/springboot05.git](https://github.com/Utkarsh-FSD/springboot05.git)
+cd springboot05
